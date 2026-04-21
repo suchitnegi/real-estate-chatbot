@@ -1,0 +1,26 @@
+# Node.js
+frontend/node_modules/
+frontend/dist/
+frontend/.npm/
+
+# Python
+backend/__pycache__/
+backend/*.py[cod]
+backend/*$py.class
+backend/venv/
+backend/.venv/
+
+# Environment Variables (CRITICAL to ignore)
+backend/.env
+frontend/.env
+*.env
+.env.*
+.env.local
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/
+.idea/
